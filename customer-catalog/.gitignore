@@ -1,0 +1,22 @@
+# Never commit real data, credentials, databases, or backups
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.bak
+*.zip
+media/
+exports/
+backups/
+private/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
